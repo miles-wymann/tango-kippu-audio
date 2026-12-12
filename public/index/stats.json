@@ -1,7 +1,7 @@
 {
- "bundles": 788,
- "bundle_bytes": 734728320,
- "clips": 53799,
+ "bundles": 797,
+ "bundle_bytes": 745280736,
+ "clips": 54115,
  "per_deck_level": {
   "ijmaster": {
    "5": {
@@ -313,24 +313,24 @@
   },
   "animecards": {
    "5": {
-    "clips": 158,
-    "bytes": 3196320
+    "clips": 191,
+    "bytes": 3906720
    },
    "4": {
-    "clips": 227,
-    "bytes": 6864576
+    "clips": 299,
+    "bytes": 8837568
    },
    "3": {
-    "clips": 421,
-    "bytes": 15129504
+    "clips": 539,
+    "bytes": 19369920
    },
    "2": {
-    "clips": 143,
-    "bytes": 5093472
+    "clips": 184,
+    "bytes": 6640416
    },
    "1": {
-    "clips": 218,
-    "bytes": 8653632
+    "clips": 270,
+    "bytes": 10735296
    }
   },
   "ghibli-totoro": {
@@ -424,29 +424,29 @@
  },
  "per_level": {
   "5": {
-   "clips": 22401,
-   "bytes": 259603008,
-   "seconds": 64897.8
+   "clips": 22434,
+   "bytes": 260313408,
+   "seconds": 65075.4
   },
   "4": {
-   "clips": 14315,
-   "bytes": 198265728,
-   "seconds": 49563.4
+   "clips": 14387,
+   "bytes": 200238720,
+   "seconds": 50056.7
   },
   "3": {
-   "clips": 11205,
-   "bytes": 182532960,
-   "seconds": 45630.8
+   "clips": 11323,
+   "bytes": 186773376,
+   "seconds": 46690.9
   },
   "2": {
-   "clips": 2568,
-   "bytes": 40726560,
-   "seconds": 10181.1
+   "clips": 2609,
+   "bytes": 42273504,
+   "seconds": 10567.9
   },
   "1": {
-   "clips": 3310,
-   "bytes": 53600064,
-   "seconds": 13399.5
+   "clips": 3362,
+   "bytes": 55681728,
+   "seconds": 13919.9
   }
  },
  "rule": "run2: content words, katakana-only ignored, 3+ levelled words drop hardest one, then hardest of rest"
