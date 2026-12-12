@@ -1,0 +1,453 @@
+{
+ "bundles": 788,
+ "bundle_bytes": 734728320,
+ "clips": 53799,
+ "per_deck_level": {
+  "ijmaster": {
+   "5": {
+    "clips": 291,
+    "bytes": 4185504
+   },
+   "4": {
+    "clips": 589,
+    "bytes": 11382048
+   },
+   "3": {
+    "clips": 883,
+    "bytes": 20487840
+   },
+   "2": {
+    "clips": 168,
+    "bytes": 3837120
+   },
+   "1": {
+    "clips": 216,
+    "bytes": 5122944
+   }
+  },
+  "tatoeba": {
+   "5": {
+    "clips": 652,
+    "bytes": 6056160
+   },
+   "4": {
+    "clips": 379,
+    "bytes": 3633120
+   },
+   "3": {
+    "clips": 168,
+    "bytes": 1603584
+   },
+   "2": {
+    "clips": 32,
+    "bytes": 284544
+   },
+   "1": {
+    "clips": 43,
+    "bytes": 394944
+   }
+  },
+  "lingodew": {
+   "5": {
+    "clips": 1811,
+    "bytes": 29774304
+   },
+   "4": {
+    "clips": 1522,
+    "bytes": 26260608
+   },
+   "3": {
+    "clips": 1384,
+    "bytes": 25036992
+   },
+   "2": {
+    "clips": 300,
+    "bytes": 5001312
+   },
+   "1": {
+    "clips": 240,
+    "bytes": 3572832
+   }
+  },
+  "persona4": {
+   "5": {
+    "clips": 692,
+    "bytes": 8380704
+   },
+   "4": {
+    "clips": 517,
+    "bytes": 7709184
+   },
+   "3": {
+    "clips": 499,
+    "bytes": 8721600
+   },
+   "2": {
+    "clips": 113,
+    "bytes": 1837344
+   },
+   "1": {
+    "clips": 97,
+    "bytes": 1621440
+   }
+  },
+  "p5r": {
+   "5": {
+    "clips": 2289,
+    "bytes": 27099264
+   },
+   "4": {
+    "clips": 2263,
+    "bytes": 33672000
+   },
+   "3": {
+    "clips": 2240,
+    "bytes": 39052800
+   },
+   "2": {
+    "clips": 483,
+    "bytes": 8189856
+   },
+   "1": {
+    "clips": 814,
+    "bytes": 14030592
+   }
+  },
+  "nihongoshark": {
+   "5": {
+    "clips": 1766,
+    "bytes": 16385568
+   },
+   "4": {
+    "clips": 938,
+    "bytes": 9766080
+   },
+   "3": {
+    "clips": 778,
+    "bytes": 9315648
+   },
+   "2": {
+    "clips": 171,
+    "bytes": 1970016
+   },
+   "1": {
+    "clips": 232,
+    "bytes": 2477568
+   }
+  },
+  "drama-manbiki": {
+   "5": {
+    "clips": 828,
+    "bytes": 7764096
+   },
+   "4": {
+    "clips": 258,
+    "bytes": 2797632
+   },
+   "3": {
+    "clips": 153,
+    "bytes": 1676544
+   },
+   "2": {
+    "clips": 44,
+    "bytes": 427776
+   },
+   "1": {
+    "clips": 64,
+    "bytes": 670656
+   }
+  },
+  "drama-shinbun": {
+   "5": {
+    "clips": 368,
+    "bytes": 4275456
+   },
+   "4": {
+    "clips": 252,
+    "bytes": 3180960
+   },
+   "3": {
+    "clips": 228,
+    "bytes": 3147072
+   },
+   "2": {
+    "clips": 39,
+    "bytes": 630912
+   },
+   "1": {
+    "clips": 70,
+    "bytes": 976608
+   }
+  },
+  "drama-yuwowakasu": {
+   "5": {
+    "clips": 491,
+    "bytes": 5948832
+   },
+   "4": {
+    "clips": 214,
+    "bytes": 2906304
+   },
+   "3": {
+    "clips": 109,
+    "bytes": 1479648
+   },
+   "2": {
+    "clips": 21,
+    "bytes": 296160
+   },
+   "1": {
+    "clips": 30,
+    "bytes": 412320
+   }
+  },
+  "drama-terracehouse-bgnd": {
+   "5": {
+    "clips": 2573,
+    "bytes": 25150368
+   },
+   "4": {
+    "clips": 1189,
+    "bytes": 13011936
+   },
+   "3": {
+    "clips": 594,
+    "bytes": 6707808
+   },
+   "2": {
+    "clips": 152,
+    "bytes": 1625856
+   },
+   "1": {
+    "clips": 187,
+    "bytes": 1898304
+   }
+  },
+  "drama-nakeddirector": {
+   "5": {
+    "clips": 1918,
+    "bytes": 20756832
+   },
+   "4": {
+    "clips": 964,
+    "bytes": 11870208
+   },
+   "3": {
+    "clips": 856,
+    "bytes": 11247360
+   },
+   "2": {
+    "clips": 169,
+    "bytes": 2094240
+   },
+   "1": {
+    "clips": 191,
+    "bytes": 2348640
+   }
+  },
+  "drama-terracehouse-tokyo": {
+   "5": {
+    "clips": 4835,
+    "bytes": 56514048
+   },
+   "4": {
+    "clips": 2794,
+    "bytes": 35446560
+   },
+   "3": {
+    "clips": 1287,
+    "bytes": 16812576
+   },
+   "2": {
+    "clips": 322,
+    "bytes": 3885216
+   },
+   "1": {
+    "clips": 419,
+    "bytes": 5069472
+   }
+  },
+  "drama-midnightdiner": {
+   "5": {
+    "clips": 2939,
+    "bytes": 34684608
+   },
+   "4": {
+    "clips": 1589,
+    "bytes": 21207264
+   },
+   "3": {
+    "clips": 1046,
+    "bytes": 14186784
+   },
+   "2": {
+    "clips": 322,
+    "bytes": 4215744
+   },
+   "1": {
+    "clips": 364,
+    "bytes": 4479360
+   }
+  },
+  "kaishi": {
+   "5": {
+    "clips": 573,
+    "bytes": 6516768
+   },
+   "4": {
+    "clips": 380,
+    "bytes": 4390272
+   },
+   "3": {
+    "clips": 383,
+    "bytes": 4417056
+   },
+   "2": {
+    "clips": 48,
+    "bytes": 539712
+   },
+   "1": {
+    "clips": 80,
+    "bytes": 878208
+   }
+  },
+  "animecards": {
+   "5": {
+    "clips": 158,
+    "bytes": 3196320
+   },
+   "4": {
+    "clips": 227,
+    "bytes": 6864576
+   },
+   "3": {
+    "clips": 421,
+    "bytes": 15129504
+   },
+   "2": {
+    "clips": 143,
+    "bytes": 5093472
+   },
+   "1": {
+    "clips": 218,
+    "bytes": 8653632
+   }
+  },
+  "ghibli-totoro": {
+   "5": {
+    "clips": 77,
+    "bytes": 992256
+   },
+   "4": {
+    "clips": 60,
+    "bytes": 857952
+   },
+   "3": {
+    "clips": 31,
+    "bytes": 420768
+   },
+   "2": {
+    "clips": 11,
+    "bytes": 112512
+   },
+   "1": {
+    "clips": 3,
+    "bytes": 28032
+   }
+  },
+  "ghibli-spirited": {
+   "5": {
+    "clips": 82,
+    "bytes": 1079712
+   },
+   "4": {
+    "clips": 71,
+    "bytes": 1008576
+   },
+   "3": {
+    "clips": 46,
+    "bytes": 619584
+   },
+   "2": {
+    "clips": 6,
+    "bytes": 60960
+   },
+   "1": {
+    "clips": 10,
+    "bytes": 112224
+   }
+  },
+  "gamegengo-n4": {
+   "5": {
+    "clips": 28,
+    "bytes": 457824
+   },
+   "4": {
+    "clips": 61,
+    "bytes": 1319808
+   },
+   "3": {
+    "clips": 33,
+    "bytes": 837600
+   },
+   "2": {
+    "clips": 7,
+    "bytes": 200544
+   },
+   "1": {
+    "clips": 10,
+    "bytes": 237792
+   }
+  },
+  "interviewing-japan": {
+   "5": {
+    "clips": 30,
+    "bytes": 384384
+   },
+   "4": {
+    "clips": 48,
+    "bytes": 980640
+   },
+   "3": {
+    "clips": 66,
+    "bytes": 1632192
+   },
+   "2": {
+    "clips": 17,
+    "bytes": 423264
+   },
+   "1": {
+    "clips": 22,
+    "bytes": 614496
+   }
+  }
+ },
+ "per_level": {
+  "5": {
+   "clips": 22401,
+   "bytes": 259603008,
+   "seconds": 64897.8
+  },
+  "4": {
+   "clips": 14315,
+   "bytes": 198265728,
+   "seconds": 49563.4
+  },
+  "3": {
+   "clips": 11205,
+   "bytes": 182532960,
+   "seconds": 45630.8
+  },
+  "2": {
+   "clips": 2568,
+   "bytes": 40726560,
+   "seconds": 10181.1
+  },
+  "1": {
+   "clips": 3310,
+   "bytes": 53600064,
+   "seconds": 13399.5
+  }
+ },
+ "rule": "run2: content words, katakana-only ignored, 3+ levelled words drop hardest one, then hardest of rest"
+}
