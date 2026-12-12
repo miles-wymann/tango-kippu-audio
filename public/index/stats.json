@@ -1,7 +1,7 @@
 {
- "bundles": 832,
- "bundle_bytes": 773657856,
- "clips": 56762,
+ "bundles": 835,
+ "bundle_bytes": 773714112,
+ "clips": 56768,
  "per_deck_level": {
   "ijmaster": {
    "5": {
@@ -27,16 +27,16 @@
   },
   "tatoeba": {
    "5": {
-    "clips": 652,
-    "bytes": 6056160
+    "clips": 655,
+    "bytes": 6082752
    },
    "4": {
-    "clips": 379,
-    "bytes": 3633120
+    "clips": 380,
+    "bytes": 3642624
    },
    "3": {
-    "clips": 168,
-    "bytes": 1603584
+    "clips": 170,
+    "bytes": 1623744
    },
    "2": {
     "clips": 32,
@@ -468,19 +468,19 @@
  },
  "per_level": {
   "5": {
-   "clips": 24129,
-   "bytes": 276184320,
-   "seconds": 69043.0
+   "clips": 24132,
+   "bytes": 276210912,
+   "seconds": 69049.7
   },
   "4": {
-   "clips": 14989,
-   "bytes": 206157024,
-   "seconds": 51536.3
+   "clips": 14990,
+   "bytes": 206166528,
+   "seconds": 51538.6
   },
   "3": {
-   "clips": 11571,
-   "bytes": 189126624,
-   "seconds": 47279.2
+   "clips": 11573,
+   "bytes": 189146784,
+   "seconds": 47284.2
   },
   "2": {
    "clips": 2642,
