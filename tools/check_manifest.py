@@ -12,6 +12,11 @@ for lv in range(1, 6):
     for r in json.load(open(f"{root}/index/n{lv}.json")):
         if r["b"] not in man or r["o"] + r["n"] > man[r["b"]][0]:
             print("BAD row", r["id"]); bad += 1
+words = 0   # Run 4: word library, index/words.json rows (b, o, n, t, w, r) must point inside a w/ bundle
+for r in json.load(open(f"{root}/index/words.json")):
+    words += 1
+    if not (r["b"].startswith("w/") and r["b"] in man and r["o"] + r["n"] <= man[r["b"]][0] and r.get("w") and r.get("r") and r["id"].endswith(tuple(f":w{k}" for k in ("", 2, 3, 4)))):
+        print("BAD word row", r.get("id")); bad += 1
 hub = 0
 for lv in range(1, 6):   # CR253: hub shards; every deck row (has b) must point inside an existing bundle, every row needs h, a, ja, lv
     for r in json.load(open(f"{root}/hub/n{lv}.json")):
@@ -24,5 +29,5 @@ for lv in range(1, 6):   # CR253: hub shards; every deck row (has b) must point 
             print("BAD hub row (no bundle, not podcast)", r["h"]); bad += 1
 files = sum(len(fs) for _, _, fs in os.walk(root))
 big = [p for p, (s, _) in man.items() if s > 25 * 1024 * 1024]
-print(f"hub rows {hub} bundles {len(man)} files {files} oversize {len(big)} bad {bad}")
+print(f"word rows {words} hub rows {hub} bundles {len(man)} files {files} oversize {len(big)} bad {bad}")
 sys.exit(1 if bad or big or files > 19500 else 0)

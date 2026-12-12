@@ -1,7 +1,7 @@
 {
- "bundles": 797,
- "bundle_bytes": 745280736,
- "clips": 54115,
+ "bundles": 832,
+ "bundle_bytes": 773657856,
+ "clips": 56762,
  "per_deck_level": {
   "ijmaster": {
    "5": {
@@ -420,34 +420,85 @@
     "clips": 22,
     "bytes": 614496
    }
+  },
+  "jlab": {
+   "5": {
+    "clips": 1128,
+    "bytes": 10234560
+   },
+   "4": {
+    "clips": 522,
+    "bytes": 5158080
+   },
+   "3": {
+    "clips": 204,
+    "bytes": 1892160
+   },
+   "2": {
+    "clips": 23,
+    "bytes": 246336
+   },
+   "1": {
+    "clips": 56,
+    "bytes": 498240
+   }
+  },
+  "humanjp": {
+   "5": {
+    "clips": 567,
+    "bytes": 5636352
+   },
+   "4": {
+    "clips": 80,
+    "bytes": 760224
+   },
+   "3": {
+    "clips": 44,
+    "bytes": 461088
+   },
+   "2": {
+    "clips": 10,
+    "bytes": 92640
+   },
+   "1": {
+    "clips": 13,
+    "bytes": 111648
+   }
   }
  },
  "per_level": {
   "5": {
-   "clips": 22434,
-   "bytes": 260313408,
-   "seconds": 65075.4
+   "clips": 24129,
+   "bytes": 276184320,
+   "seconds": 69043.0
   },
   "4": {
-   "clips": 14387,
-   "bytes": 200238720,
-   "seconds": 50056.7
+   "clips": 14989,
+   "bytes": 206157024,
+   "seconds": 51536.3
   },
   "3": {
-   "clips": 11323,
-   "bytes": 186773376,
-   "seconds": 46690.9
+   "clips": 11571,
+   "bytes": 189126624,
+   "seconds": 47279.2
   },
   "2": {
-   "clips": 2609,
-   "bytes": 42273504,
-   "seconds": 10567.9
+   "clips": 2642,
+   "bytes": 42612480,
+   "seconds": 10652.6
   },
   "1": {
-   "clips": 3362,
-   "bytes": 55681728,
-   "seconds": 13919.9
+   "clips": 3431,
+   "bytes": 56291616,
+   "seconds": 14072.3
   }
  },
- "rule": "run2: content words, katakana-only ignored, 3+ levelled words drop hardest one, then hardest of rest"
+ "rule": "run2: content words, katakana-only ignored, 3+ levelled words drop hardest one, then hardest of rest",
+ "words": {
+  "humanjp": {
+   "clips": 772,
+   "bytes": 3285792,
+   "bundles": 4
+  }
+ }
 }
